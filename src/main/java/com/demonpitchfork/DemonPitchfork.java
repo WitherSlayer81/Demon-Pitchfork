@@ -30,7 +30,7 @@ public class DemonPitchfork implements ModInitializer {
                 .fireResistant()));
 CreativeModeTabEvents.modifyOutputEvent(ResourceKey.create(Registries.CREATIVE_MODE_TAB,
         Identifier.fromNamespaceAndPath("minecraft", "combat")))
-        .register(output -> output.accept(pitchfork))
+        .register(output -> output.accept(pitchfork));
         // drop the spear jab and extra reach
         DefaultItemComponentEvents.MODIFY.register(context -> context.modify(pitchfork, builder -> {
             builder.set(DataComponents.PIERCING_WEAPON, null);
