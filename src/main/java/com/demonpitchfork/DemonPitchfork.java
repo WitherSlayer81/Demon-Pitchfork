@@ -31,7 +31,7 @@ public class DemonPitchfork implements ModInitializer {
         // drop the spear jab and extra reach
         DefaultItemComponentEvents.MODIFY.register(context -> context.modify(pitchfork, builder -> {
             builder.set(DataComponents.PIERCING_WEAPON, null);
-            builder.set(DataComponents.SWING_ANIMATION, null);
+            builder.set(DataComponents.ATTACK_ANIMATION, null);
             builder.set(DataComponents.ATTACK_RANGE, null);
             builder.set(DataComponents.MINIMUM_ATTACK_CHARGE, null);
         }));
