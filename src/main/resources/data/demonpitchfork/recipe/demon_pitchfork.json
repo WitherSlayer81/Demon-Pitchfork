@@ -1,1 +1,18 @@
-{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["BBB", " S ", " B "], "key": {"B": "minecraft:blaze_rod", "S": "minecraft:netherite_spear"}, "result": {"id": "demonpitchfork:demon_pitchfork"}}
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NHN",
+    "RBR",
+    " B "
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "H": "minecraft:heavy_core",
+    "R": "minecraft:redstone",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "demonpitchfork:demon_pitchfork"
+  }
+}
