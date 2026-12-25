@@ -11,6 +11,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ToolMaterial;
 import net.minecraft.world.item.component.Weapon;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 
 public class DemonPitchfork implements ModInitializer {
     public static final ResourceKey<Item> KEY = ResourceKey.create(Registries.ITEM,
@@ -27,7 +28,9 @@ public class DemonPitchfork implements ModInitializer {
                 // stuns shields for 5 seconds
                 .component(DataComponents.WEAPON, new Weapon(1, 5.0F))
                 .fireResistant()));
-
+CreativeModeTabEvents.modifyOutputEvent(ResourceKey.create(Registries.CREATIVE_MODE_TAB,
+        Identifier.fromNamespaceAndPath("minecraft", "combat")))
+        .register(output -> output.accept(pitchfork))
         // drop the spear jab and extra reach
         DefaultItemComponentEvents.MODIFY.register(context -> context.modify(pitchfork, builder -> {
             builder.set(DataComponents.PIERCING_WEAPON, null);
