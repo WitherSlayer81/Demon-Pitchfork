@@ -38,4 +38,8 @@ public class PitchforkItem extends Item {
             living.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false, true));
         }
     }
+        @Override
+    public void hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
+        target.igniteForSeconds(30.0F);
+    }
 }
