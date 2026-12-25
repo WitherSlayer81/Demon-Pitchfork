@@ -24,7 +24,7 @@ public class DemonPitchfork implements ModInitializer {
                 .setId(KEY)
                 .spear(ToolMaterial.NETHERITE, 1.15F, 1.2F, 0.4F, 2.5F, 9.0F, 5.5F, 5.1F, 8.75F, 4.6F)
                 // 19 attack damage, sword speed
-                .sword(ToolMaterial.NETHERITE, 14.0F, -2.4F)
+                .sword(ToolMaterial.NETHERITE, 9.0F, -2.4F)
                 .component(DataComponents.WEAPON, new Weapon(1, 5.0F))
                 .component(DataComponents.UNBREAKABLE, Unit.INSTANCE)
                 .fireResistant()));
@@ -39,6 +39,7 @@ public class DemonPitchfork implements ModInitializer {
             builder.set(DataComponents.ATTACK_RANGE, null);
             builder.set(DataComponents.MINIMUM_ATTACK_CHARGE, null);
             builder.set(DataComponents.ENCHANTABLE, null);
+            builder.set(DataComponents.ENCHANTMENTS, null);
         }));
     }
 }
